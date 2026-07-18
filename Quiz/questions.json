@@ -1,0 +1,56 @@
+[
+  {
+    "subject": "Python",
+    "question": "Which keyword is used to create a function in Python?",
+    "options": ["function", "def", "fun", "define"],
+    "answer": "def"
+  },
+  {
+    "subject": "Python",
+    "question": "Which library is used for data analysis?",
+    "options": ["Pandas", "Django", "Flask", "React"],
+    "answer": "Pandas"
+  },
+  {
+    "subject": "Python",
+    "question": "Which data type stores multiple values?",
+    "options": ["List", "Integer", "Float", "Boolean"],
+    "answer": "List"
+  },
+  {
+    "subject": "Java",
+    "question": "Which method is the entry point of a Java program?",
+    "options": ["main()", "run()", "start()", "begin()"],
+    "answer": "main()"
+  },
+  {
+    "subject": "Java",
+    "question": "Which keyword is used for inheritance?",
+    "options": ["extends", "inherit", "implements", "super"],
+    "answer": "extends"
+  },
+  {
+    "subject": "DBMS",
+    "question": "Which language is used to manage databases?",
+    "options": ["SQL", "HTML", "CSS", "Python"],
+    "answer": "SQL"
+  },
+  {
+    "subject": "DBMS",
+    "question": "Which key uniquely identifies a record?",
+    "options": ["Primary Key", "Foreign Key", "Candidate Key", "Unique Key"],
+    "answer": "Primary Key"
+  },
+  {
+    "subject": "Data Science",
+    "question": "Which library is used for visualization?",
+    "options": ["Matplotlib", "Django", "Flask", "React"],
+    "answer": "Matplotlib"
+  },
+  {
+    "subject": "Data Science",
+    "question": "Which library is used for data manipulation?",
+    "options": ["Pandas", "OpenCV", "NumPy", "Tkinter"],
+    "answer": "Pandas"
+  }
+]
